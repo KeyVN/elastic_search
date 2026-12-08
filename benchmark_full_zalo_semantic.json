@@ -1,0 +1,99 @@
+{
+  "dataset": "zalo",
+  "dataset_name": "Zalo AI Legal Text Retrieval VN",
+  "index_name": "zalo_legal_retrieval",
+  "corpus_count": 61425,
+  "mode": "semantic",
+  "use_reranker": false,
+  "alpha": 0.5,
+  "embedding_model": "bkai-foundation-models/vietnamese-bi-encoder",
+  "reranker_model": null,
+  "timestamp": "2026-11-11 18:27:38",
+  "k_list": [
+    1,
+    3,
+    5,
+    10,
+    20,
+    50
+  ],
+  "quality": {
+    "Hit@1": 39.24205378973105,
+    "Recall@1": 38.997555012224936,
+    "Hit@3": 56.96821515892421,
+    "Recall@3": 56.66259168704156,
+    "Hit@5": 63.56968215158925,
+    "Recall@5": 63.2640586797066,
+    "Hit@10": 73.59413202933986,
+    "Recall@10": 73.2885085574572,
+    "Hit@20": 79.95110024449878,
+    "Recall@20": 79.52322738386309,
+    "Hit@50": 87.4083129584352,
+    "Recall@50": 86.98044009779952,
+    "MRR@10": 0.4995997787868203,
+    "NDCG@10": 0.5544999019280686
+  },
+  "latency": {
+    "min_ms": 22.250099998927908,
+    "mean_ms": 62.10230440097572,
+    "p50_ms": 60.61184999998659,
+    "p90_ms": 71.41104999936945,
+    "p95_ms": 79.09634500028915,
+    "p99_ms": 92.68500699952727,
+    "max_ms": 255.4511000016646,
+    "std_ms": 10.995178400343077,
+    "sequential_qps": 16.087660774609294
+  },
+  "throughput_load_test": [
+    {
+      "concurrency": 1,
+      "queries": 77,
+      "duration_sec": 4.08,
+      "qps": 18.86,
+      "mean_latency_ms": 52.12,
+      "p50_latency_ms": 52.06,
+      "p95_latency_ms": 54.2,
+      "p99_latency_ms": 54.56
+    },
+    {
+      "concurrency": 2,
+      "queries": 152,
+      "duration_sec": 4.06,
+      "qps": 37.44,
+      "mean_latency_ms": 53.36,
+      "p50_latency_ms": 53.0,
+      "p95_latency_ms": 57.56,
+      "p99_latency_ms": 59.05
+    },
+    {
+      "concurrency": 4,
+      "queries": 272,
+      "duration_sec": 4.03,
+      "qps": 67.46,
+      "mean_latency_ms": 59.2,
+      "p50_latency_ms": 59.08,
+      "p95_latency_ms": 66.65,
+      "p99_latency_ms": 70.57
+    },
+    {
+      "concurrency": 8,
+      "queries": 473,
+      "duration_sec": 4.07,
+      "qps": 116.27,
+      "mean_latency_ms": 68.6,
+      "p50_latency_ms": 70.34,
+      "p95_latency_ms": 82.71,
+      "p99_latency_ms": 93.94
+    },
+    {
+      "concurrency": 16,
+      "queries": 783,
+      "duration_sec": 4.06,
+      "qps": 192.95,
+      "mean_latency_ms": 82.37,
+      "p50_latency_ms": 82.15,
+      "p95_latency_ms": 124.57,
+      "p99_latency_ms": 144.08
+    }
+  ]
+}
